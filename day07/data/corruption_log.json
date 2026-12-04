@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "source": "day06\\data\\sales_100k.csv",
+  "source_rows": 100000,
+  "corrupted_rows": 100500,
+  "injected_rows": 3300,
+  "injected_share_pct": 3.3,
+  "duplicate_rows": 500,
+  "by_type": {
+    "whitespace_case": 500,
+    "duplicate_sale_id": 500,
+    "empty_product": 400,
+    "invalid_date": 400,
+    "comma_decimal_price": 400,
+    "empty_price": 300,
+    "negative_price": 300,
+    "invalid_status": 300,
+    "empty_quantity": 200
+  },
+  "notes": [
+    "Исходный файл day06/data/sales_100k.csv не изменяется.",
+    "Синтаксические варианты (comma_decimal_price, whitespace_case) должны восстанавливаться очисткой.",
+    "empty_*, invalid_*, negative_price, invalid_status уходят в карантин.",
+    "duplicate_sale_id удаляются по стабильному sale_id."
+  ]
+}

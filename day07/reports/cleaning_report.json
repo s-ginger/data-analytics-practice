@@ -1,0 +1,30 @@
+{
+  "source": "day07\\data\\sales_corrupted.csv",
+  "input_rows": 100500,
+  "clean_rows": 98100,
+  "duplicate_rows": 500,
+  "quarantine_rows": 1900,
+  "balance": "100500 = 98100 + 500 + 1900",
+  "balance_ok": true,
+  "by_reason": {
+    "invalid_date": 400,
+    "invalid_status": 234,
+    "missing_price": 300,
+    "missing_product": 400,
+    "missing_quantity": 200,
+    "missing_status": 66,
+    "negative_price": 300
+  },
+  "clean_unique_sale_ids": true,
+  "clean_min_price": 1530.0,
+  "clean_min_quantity": 1,
+  "max_duplicate_sale_id_count": 1,
+  "rules_version": "day07-v1",
+  "rules": [
+    "Пробелы и регистр в product/category/status нормализуются.",
+    "Десятичная запятая и пробелы в цене преобразуются в число.",
+    "Пустые или неразборчивые даты, пустые поля, отрицательная цена, нулевое/отрицательное количество и неизвестный статус уходят в карантин.",
+    "Дубликаты удаляются только по sale_id, первая запись сохраняется.",
+    "Сырой файл не перезаписывается; выход детерминирован."
+  ]
+}

@@ -1,0 +1,19 @@
+=== broad_status_date ===
+--- до индекса ---
+(7, 0, 216, 'SCAN sales_large')
+(13, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+(53, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+--- после индекса ---
+(8, 0, 51, 'SEARCH sales_large USING INDEX idx_sales_status_date (status=? AND date>?)')
+(14, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+(54, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+
+=== selective_7_days ===
+--- до индекса ---
+(7, 0, 216, 'SCAN sales_large')
+(15, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+(55, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+--- после индекса ---
+(8, 0, 49, 'SEARCH sales_large USING INDEX idx_sales_status_date (status=? AND date>? AND date<?)')
+(15, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+(55, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')

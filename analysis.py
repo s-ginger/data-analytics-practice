@@ -97,7 +97,9 @@ def build_charts(df):
 
     products = df.groupby("product")["revenue"].sum().sort_values(ascending=False)
     categories = df.groupby("category")["revenue"].sum().sort_values(ascending=False)
-    units_by_product = df.groupby("product")["quantity"].sum().sort_values(ascending=False)
+    units_by_product = (
+        df.groupby("product")["quantity"].sum().sort_values(ascending=False)
+    )
 
     fig, ax = plt.subplots(figsize=(12, 6))
     products.plot(kind="bar", ax=ax, color="#3b82f6")
@@ -218,8 +220,12 @@ def main():
 
     best_day = daily.idxmax()
     worst_day = daily.idxmin()
-    print(f"\nДень с максимальной выручкой: {best_day:%Y-%m-%d} ({daily.max():,.0f} тенге)")
-    print(f"День с минимальной выручкой: {worst_day:%Y-%m-%d} ({daily.min():,.0f} тенге)")
+    print(
+        f"\nДень с максимальной выручкой: {best_day:%Y-%m-%d} ({daily.max():,.0f} тенге)"
+    )
+    print(
+        f"День с минимальной выручкой: {worst_day:%Y-%m-%d} ({daily.min():,.0f} тенге)"
+    )
 
     check_quality(df)
     investigate_outlier(df)

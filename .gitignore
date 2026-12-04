@@ -3,5 +3,14 @@ __pycache__/
 *.pyc
 *.pyo
 *.log
+*.tmp
 .streamlit/
 shop_backup.db
+
+# Крупные воспроизводимые наборы (создаются скриптами)
+day06/data/sales_100k.csv
+day07/data/sales_corrupted.csv
+day07/data/clean/sales.csv
+day09/data/sales_1m.csv
+day09/data/*.db
+day09/data/*.db-*

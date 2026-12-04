@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "n_rows_daily": 100000,
+  "n_orders_daily": 65000,
+  "n_customers": 12000,
+  "n_rows_benchmark": 1000000,
+  "n_orders_benchmark": 650000,
+  "risk_threshold_days": 90,
+  "comparison_thresholds": [60, 90, 120],
+  "forecast_test_days": 30,
+  "forecast_windows": [7, 14],
+  "selective_period": {
+    "start": "2025-03-01",
+    "end": "2025-03-08"
+  }
+}

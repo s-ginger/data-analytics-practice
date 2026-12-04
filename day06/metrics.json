@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "rows": 100000,
+  "unique_sale_ids": 100000,
+  "unique_orders": 65000,
+  "unique_customers": 11945,
+  "status_counts": {
+    "paid": 89818,
+    "returned": 6014,
+    "cancelled": 4168
+  },
+  "return_share_pct": 6.01,
+  "cancelled_share_pct": 4.17,
+  "paid_rows": 89818,
+  "paid_revenue": 4368349292.0,
+  "avg_order_value": 74787.7,
+  "median_order_value": 37457.5,
+  "by_month": {
+    "2025-01": 365616682.0,
+    "2025-02": 333462214.0,
+    "2025-03": 370442428.0,
+    "2025-04": 364649770.0,
+    "2025-05": 381731593.0,
+    "2025-06": 344406655.0,
+    "2025-07": 358930588.0,
+    "2025-08": 372516488.0,
+    "2025-09": 369683329.0,
+    "2025-10": 370054732.0,
+    "2025-11": 362496108.0,
+    "2025-12": 374358705.0
+  },
+  "first_three_months_revenue": 1069521324.0,
+  "last_three_months_revenue": 1106909545.0,
+  "change_first_last_pct": 3.5,
+  "top_products": {
+    "Ноутбук": 750310551.0,
+    "Велосипед": 729838553.0,
+    "Смартфон": 605051682.0,
+    "Планшет": 507200043.0,
+    "Пылесос": 375322599.0,
+    "Монитор": 336584589.0,
+    "Кресло": 201663717.0,
+    "Наушники": 162995438.0,
+    "Гантели": 120636185.0,
+    "Постель": 95739123.0
+  },
+  "category_revenue": {
+    "Электроника": 2362142303.0,
+    "Спорт": 977477887.0,
+    "Дом": 788369483.0,
+    "Книги": 240359619.0
+  },
+  "charts": {
+    "monthly": "day06/charts/monthly.png",
+    "top_products": "day06/charts/top_products.png",
+    "categories": "day06/charts/categories.png",
+    "order_distribution": "day06/charts/order_distribution.png"
+  }
+}

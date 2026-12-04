@@ -1,0 +1,4 @@
+threshold_days,at_risk_customers,at_risk_revenue,new_customers,regular_customers,other_customers
+60,4952,1622508133.01,42,6107,788
+90,3223,989601511.91,42,7691,933
+120,2034,570979921.88,42,8749,1064

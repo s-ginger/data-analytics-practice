@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-01-01",
+  "risk_threshold_days": 90,
+  "comparison_thresholds": [
+    {
+      "threshold_days": 60,
+      "at_risk_customers": 4952,
+      "at_risk_revenue": 1622508133.01,
+      "new_customers": 42,
+      "regular_customers": 6107,
+      "other_customers": 788
+    },
+    {
+      "threshold_days": 90,
+      "at_risk_customers": 3223,
+      "at_risk_revenue": 989601511.91,
+      "new_customers": 42,
+      "regular_customers": 7691,
+      "other_customers": 933
+    },
+    {
+      "threshold_days": 120,
+      "at_risk_customers": 2034,
+      "at_risk_revenue": 570979921.88,
+      "new_customers": 42,
+      "regular_customers": 8749,
+      "other_customers": 1064
+    }
+  ],
+  "customers": 11889,
+  "inconsistent_orders": 0,
+  "paid_revenue": 4285192960.32,
+  "monetary_total": 4285192960.32,
+  "revenue_share_sum_pct": 100.0,
+  "segments": {
+    "новый": {
+      "customers": 42,
+      "revenue": 4343262.85,
+      "orders": 52,
+      "avg_check": 83524.29,
+      "revenue_share_pct": 0.1
+    },
+    "постоянный": {
+      "customers": 7691,
+      "revenue": 3185880430.49,
+      "orders": 43195,
+      "avg_check": 73755.77,
+      "revenue_share_pct": 74.35
+    },
+    "в зоне риска": {
+      "customers": 3223,
+      "revenue": 989601511.91,
+      "orders": 13085,
+      "avg_check": 75628.7,
+      "revenue_share_pct": 23.09
+    },
+    "прочий": {
+      "customers": 933,
+      "revenue": 105367755.07,
+      "orders": 1428,
+      "avg_check": 73786.94,
+      "revenue_share_pct": 2.46
+    }
+  },
+  "charts": {
+    "segments": "day08/charts/segments.png",
+    "recency_monetary": "day08/charts/recency_monetary.png"
+  },
+  "rules": [
+    {
+      "priority": 1,
+      "segment": "новый",
+      "rule": "tenure <= 30 дней (первая покупка не более 30 дней назад)"
+    },
+    {
+      "priority": 2,
+      "segment": "в зоне риска",
+      "rule": "recency > 90 и frequency >= 2"
+    },
+    {
+      "priority": 3,
+      "segment": "постоянный",
+      "rule": "frequency >= 3 заказа"
+    },
+    {
+      "priority": 4,
+      "segment": "прочий",
+      "rule": "все остальные клиенты"
+    }
+  ]
+}

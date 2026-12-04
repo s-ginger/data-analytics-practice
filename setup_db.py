@@ -4,6 +4,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "shop.db"
 
+
+
 SALES = [
     ("Ноутбук", "Техника", 320000, 2, "2026-11-01"),
     ("Мышь", "Аксессуары", 6500, 8, "2026-11-01"),
@@ -65,7 +67,9 @@ def main():
         conn.commit()
         print(f"База данных создана! Добавлено записей: {len(SALES)}")
     else:
-        print(f"Таблица sales уже содержит {existing} записей. Повторная вставка пропущена.")
+        print(
+            f"Таблица sales уже содержит {existing} записей. Повторная вставка пропущена."
+        )
 
     cursor.execute("SELECT COUNT(DISTINCT category) FROM sales")
     categories = cursor.fetchone()[0]

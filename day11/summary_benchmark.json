@@ -1,0 +1,41 @@
+{
+  "run_at": "2026-12-04T11:32:57+00:00",
+  "mode": "benchmark",
+  "seed": 42,
+  "timings_seconds": {
+    "day09/generate_million.py": 5.54,
+    "day09/load_million.py": 12.61,
+    "day09/benchmark.py": 22.75
+  },
+  "rows": 1000000,
+  "csv_paid_revenue": 43869304108.0,
+  "sql_paid_revenue": 43869304108.0,
+  "db_size_mb": 66.55,
+  "index_seconds": 4.194,
+  "db_growth_mb": 23.4,
+  "queries": {
+    "broad_status_date": {
+      "median_before_s": 0.260578,
+      "median_after_s": 1.616559,
+      "speedup_x": 0.16,
+      "rows_equal": true
+    },
+    "selective_7_days": {
+      "median_before_s": 0.120112,
+      "median_after_s": 0.062612,
+      "speedup_x": 1.92,
+      "rows_equal": true
+    }
+  },
+  "validation": {
+    "million_rows": true,
+    "sale_id_unique": true,
+    "db_rows_match": true,
+    "revenue_match": true,
+    "no_duplicates": true,
+    "query_results_equal": true,
+    "all_ok": true
+  },
+  "signature": "3d28e8e3a98cff48b717f7ed47c7730287329cc4ddac6124983bfe493463330a",
+  "reproducible_with_previous": true
+}

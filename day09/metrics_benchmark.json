@@ -1,0 +1,25 @@
+{
+  "repeats": 5,
+  "index_sql": "CREATE INDEX IF NOT EXISTS idx_sales_status_date ON sales_large(status, date)",
+  "index_seconds": 4.194,
+  "db_size_mb_before_index": 66.55,
+  "db_size_mb_after_index": 89.95,
+  "db_growth_mb": 23.4,
+  "queries": {
+    "broad_status_date": {
+      "median_before_s": 0.260578,
+      "median_after_s": 1.616559,
+      "speedup_x": 0.16,
+      "rows_equal": true
+    },
+    "selective_7_days": {
+      "median_before_s": 0.120112,
+      "median_after_s": 0.062612,
+      "speedup_x": 1.92,
+      "rows_equal": true
+    }
+  },
+  "raw_csv": "day09\\results\\benchmark_raw.csv",
+  "summary_csv": "day09\\results\\benchmark_summary.csv",
+  "plans_file": "day09\\results\\explain_plans.txt"
+}

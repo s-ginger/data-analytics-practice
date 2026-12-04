@@ -1,0 +1,120 @@
+{
+  "run_at": "2026-12-04T11:32:17+00:00",
+  "mode": "daily",
+  "seed": 42,
+  "timings_seconds": {
+    "day06/generate_sales.py": 0.99,
+    "day06/analyze_sales.py": 1.87,
+    "day07/corrupt_sales.py": 0.96,
+    "day07/clean_sales.py": 1.61,
+    "day07/test_clean_sales.py": 3.73,
+    "day08/segment.py": 1.96,
+    "day10/forecast.py": 1.63
+  },
+  "rows_generated": 100000,
+  "unique_orders": 65000,
+  "unique_customers": 11945,
+  "return_share_pct": 6.01,
+  "generated_paid_revenue": 4368349292.0,
+  "avg_order_value": 74787.7,
+  "cleaning": {
+    "input_rows": 100500,
+    "clean_rows": 98100,
+    "duplicate_rows": 500,
+    "quarantine_rows": 1900,
+    "losses": 2400,
+    "loss_pct": 2.39,
+    "balance_ok": true,
+    "by_reason": {
+      "invalid_date": 400,
+      "invalid_status": 234,
+      "missing_price": 300,
+      "missing_product": 400,
+      "missing_quantity": 200,
+      "missing_status": 66,
+      "negative_price": 300
+    }
+  },
+  "clean_paid_revenue": 4285192960.32,
+  "revenue_loss_after_cleaning": 83156331.68,
+  "revenue_loss_pct": 1.9,
+  "segments": {
+    "новый": {
+      "customers": 42,
+      "revenue": 4343262.85,
+      "orders": 52,
+      "avg_check": 83524.29,
+      "revenue_share_pct": 0.1
+    },
+    "постоянный": {
+      "customers": 7691,
+      "revenue": 3185880430.49,
+      "orders": 43195,
+      "avg_check": 73755.77,
+      "revenue_share_pct": 74.35
+    },
+    "в зоне риска": {
+      "customers": 3223,
+      "revenue": 989601511.91,
+      "orders": 13085,
+      "avg_check": 75628.7,
+      "revenue_share_pct": 23.09
+    },
+    "прочий": {
+      "customers": 933,
+      "revenue": 105367755.07,
+      "orders": 1428,
+      "avg_check": 73786.94,
+      "revenue_share_pct": 2.46
+    }
+  },
+  "risk_threshold_days": 90,
+  "forecast": {
+    "mae": {
+      "baseline_shift7": 1973724.26,
+      "moving_avg_7": 1327931.69,
+      "moving_avg_14": 1279954.59
+    },
+    "chosen_model": "moving_avg_14",
+    "next_date": "2026-01-01",
+    "chosen_next_forecast": 12314396.04
+  },
+  "charts": {
+    "day06": {
+      "monthly": "day06/charts/monthly.png",
+      "top_products": "day06/charts/top_products.png",
+      "categories": "day06/charts/categories.png",
+      "order_distribution": "day06/charts/order_distribution.png"
+    },
+    "day08": {
+      "segments": "day08/charts/segments.png",
+      "recency_monetary": "day08/charts/recency_monetary.png"
+    },
+    "day10": {
+      "forecast": "day10/charts/forecast.png",
+      "weekday": "day10/charts/weekday.png",
+      "monthly": "day10/charts/monthly.png"
+    }
+  },
+  "file_hashes": {
+    "sales_100k.csv": "0267fc989855b47281e4a75e8ac4af1dedf3b0c654432d4f131eaef94d8c0652",
+    "sales_corrupted.csv": "e349a27aa7ee87daa206b671fafc3de91a99f0fabf0742dcb298a1c17e76be54",
+    "clean_sales.csv": "e21f8aed6033a07c91841c9705587bcd80b5750e8b99a8165b6fbd54f00a68fd",
+    "segments.csv": "3e36e56e63869f809a4c674147d86e6ad820c123259f83aaf1e1bef513426fa3",
+    "forecast_test.csv": "244a4766c185c1bfd29be4becad56e364dfc7c794a87d97325945654f3cf3cb9"
+  },
+  "validation": {
+    "rows_100k": true,
+    "sale_id_unique": true,
+    "cleaning_balance": true,
+    "clean_sale_id_unique": true,
+    "segments_cover_all_customers": true,
+    "segment_shares_100": true,
+    "forecast_test_30_days": true,
+    "forecast_mae_finite": true,
+    "required_files": true,
+    "all_ok": true
+  },
+  "signature": "ac639b463b02a46ac4412bbda0d1e2c977e4dac5347a265726389e110868ab6c",
+  "reproducible_with_previous": true
+}

@@ -1,0 +1,12 @@
+{
+  "csv_rows": 1000000,
+  "db_rows": 1000000,
+  "csv_paid_revenue": 43869304108.0,
+  "sql_paid_revenue": 43869304108.0,
+  "revenue_match": true,
+  "duplicate_sale_ids": 0,
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-31",
+  "db_size_mb": 66.55,
+  "load_seconds": 11.9
+}
